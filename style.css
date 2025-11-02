@@ -1,0 +1,72 @@
+html{
+    height: 100%;
+    margin: 0;
+}
+body{
+    /* background: #2A7B9B; */
+    background: linear-gradient(0deg,rgb(122, 61, 23) 0%, rgb(213, 228, 219) 50%, rgb(104, 163, 221) 100%);
+    text-align: center;
+}
+.heading{
+    font-size: 2.5rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 900;
+    color: rgb(255, 0, 0);
+    border: 1px solid;
+    border-radius: 25px;
+    border-color: darkblue;
+    padding: 10px 0;
+    background-color: aliceblue;
+    width: 450px;
+    margin: auto;
+}
+
+.enterCity{
+    margin: 20px 0;
+    font-size: 2rem;
+}
+
+#cityName,#submit{
+    font-size: 1.5rem;
+}
+
+#submit{
+    color: blue;
+    background-color: lightcyan;
+}
+
+#Container{
+    border: 10px solid red;
+    border-radius: 10px;
+    width: 250px;
+    height: 260px;
+    padding: 10px 30px;
+    background: linear-gradient(0deg,rgb(22, 19, 208) 0%, rgb(213, 228, 219) 50%, rgb(229, 114, 13) 100%);
+    margin: auto;
+}
+#City{
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    color: black;
+}
+
+#Temperature{
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+#Emoji{
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+#Weather{
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+

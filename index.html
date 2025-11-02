@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class = "heading">Today's Weather Report</div>
+    <div class = "enterCity">
+        <input type="text" name="City" id="cityName">
+        <button type="submit" onclick="showCityData()" id="submit">Get Weather</button>
+    </div>
+    <div id="Container">
+        <div id="City">New Delhi</div>
+        <div id="Temperature">90°</div>
+        <div id="Emoji">🌤️</div>
+        <div id="Weather">Sunny</div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
