@@ -39,7 +39,6 @@ body{
     border: 10px solid red;
     border-radius: 10px;
     width: 250px;
-    height: 260px;
     padding: 10px 30px;
     background: linear-gradient(0deg,rgb(22, 19, 208) 0%, rgb(213, 228, 219) 50%, rgb(229, 114, 13) 100%);
     margin: auto;
@@ -67,6 +66,7 @@ body{
 #Weather{
     font-size: 2rem;
     font-weight: 900;
-    margin-bottom: 20px;
+    /* margin-bottom: 20px; */
+    padding-bottom: 20px;
 }
 
